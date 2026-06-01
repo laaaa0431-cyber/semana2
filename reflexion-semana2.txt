@@ -1,0 +1,3 @@
+¿Por qué es importante para un desarrollador saber usar la terminal para navegar y organizar archivos dentro de un proyecto?
+
+Conocer la terminal es una habilidad básica para cualquier desarrollador porque permite ejecutar comandos directamente sobre el sistema sin necesidad de usar el mouse o interfaces visuales. Organizar archivos y carpetas desde allí ayuda a mantener los proyectos ordenados y facilita el uso de herramientas como Git. Sin este conocimiento sería muy difícil trabajar en proyectos reales de programación donde todo se maneja desde la línea de comandos.
